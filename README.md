@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123B70,100:6D28D9&height=220&section=header&text=EDSON%20MARIANO&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=TECHNOLOGY%20%7C%20PYTHON%20%7C%20DATA%20ENGINEERING&descSize=14&descAlignY=58&descColor=93C5FD" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=60A5FA&center=true&vCenter=true&width=650&lines=Transformando+conhecimento+em+possibilidades.;Explorando+o+universo+dos+dados.;Construindo+solu%C3%A7%C3%B5es+com+Python.;Aprender.+Experimentar.+Evoluir." alt="Apresentação animada"/>
-
 </div>
 
 ---
@@ -35,9 +33,15 @@ Acredito que conhecimento ganha valor quando colocado em prática.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EdsonMarianoS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=60A5FA&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=EdsonMarianoS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=60A5FA&icon_color=8B5CF6&text_color=C9D1D9&include_all_commits=true" alt="Estatísticas e commits"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdsonMarianoS&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=60A5FA&text_color=C9D1D9" alt="Linguagens"/>
+
+</div>
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=EdsonMarianoS&bg_color=050816&color=60A5FA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade e commits"/>
 
 </div>
 
